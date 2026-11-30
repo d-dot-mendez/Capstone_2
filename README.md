@@ -1,2 +1,2 @@
-# Capstone_2
-In this capstone I am working for a fictional company where I will be analyzing their sales in certain regions. 
+# Objectives
+I am a data analyst working for EmporiUm. I am analyzing sales in Colorado and Massachusetts to see how well each state performs and how we can increase profit. 
